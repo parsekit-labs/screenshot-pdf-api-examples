@@ -1,0 +1,9 @@
+{
+  "name": "parsekit-screenshot-pdf-api-examples",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Runnable Node.js examples for ParseKit Clean Website Screenshot & PDF API on Apify",
+  "dependencies": {
+    "apify-client": "^2.10.0"
+  }
+}

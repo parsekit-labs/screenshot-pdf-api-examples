@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apify-parsekit-screenshot-pdf": {
+      "url": "https://mcp.apify.com/?actors=parsekit/clean-screenshot-pdf-generator",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  }
+}

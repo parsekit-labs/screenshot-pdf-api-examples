@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://example.com/",
+    "finalUrl": "https://example.com/",
+    "statusCode": 200,
+    "pageTitle": "Example Domain",
+    "outputFormat": "png+pdf",
+    "devicePreset": "desktop",
+    "colorScheme": "light",
+    "viewportWidth": 1440,
+    "viewportHeight": 900,
+    "imageWidth": 1440,
+    "imageHeight": 900,
+    "screenshotKey": "shot_001_example.com.png",
+    "screenshotUrl": "https://api.apify.com/v2/key-value-stores/pEmNLNBvFO8CoLm7e/records/shot_001_example.com.png",
+    "screenshotBytes": 76068,
+    "pdfKey": "doc_001_example.com.pdf",
+    "pdfUrl": "https://api.apify.com/v2/key-value-stores/pEmNLNBvFO8CoLm7e/records/doc_001_example.com.pdf",
+    "pdfBytes": 48215,
+    "cookieBannersRemoved": 0,
+    "lazyImagesLoaded": 0,
+    "blockedRequestsCount": 0,
+    "renderTimeMs": 2099,
+    "capturedAt": "2026-12-02T06:30:30.106119+00:00"
+  }
+]
